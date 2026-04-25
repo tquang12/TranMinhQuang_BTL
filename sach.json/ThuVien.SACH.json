@@ -1,0 +1,793 @@
+[
+  {
+    "_id": {
+      "$oid": "69248af97f8f0013f8cf8c24"
+    },
+    "TENSACH": "Giết con chim nhại",
+    "TACGIA": "Harper Lee",
+    "DONGIA": 190000,
+    "NAMXUATBAN": 2023,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 0,
+    "COVER": "https://307a0e78.vws.vegacdn.vn/view/v2/image/img.fm_audio_book/0/0/0/1346.jpg?v=1&w=480&h=700",
+    "THELOAI": {
+      "$oid": "692482cf2847462505c8eb6b"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 1
+  },
+  {
+    "_id": {
+      "$oid": "69248bee7f8f0013f8cf8c30"
+    },
+    "TENSACH": "Kiêu hãnh và Định kiến",
+    "TACGIA": "Jane Austen",
+    "DONGIA": 210000,
+    "NAMXUATBAN": 2019,
+    "MANXB": {
+      "$oid": "6924816d2847462505c8eb49"
+    },
+    "SOLUONG": 30,
+    "COVER": "https://tiemsach.org/wp-content/uploads/2023/07/Ebook-Kieu-hanh-va-dinh-kien.jpg",
+    "THELOAI": {
+      "$oid": "692482cf2847462505c8eb6b"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69248df89b1b1a36213907d5"
+    },
+    "TENSACH": "Đại gia Gatsby",
+    "TACGIA": "F. Scott Fitzgerald",
+    "DONGIA": 200000,
+    "NAMXUATBAN": 2021,
+    "MANXB": {
+      "$oid": "6924816d2847462505c8eb49"
+    },
+    "SOLUONG": 30,
+    "COVER": "https://cdn1.fahasa.com/media/flashmagazine/images/page_images/gatsby_vi_dai_tai_ban_2024/2025_06_12_17_04_45_1-390x510.jpg",
+    "THELOAI": {
+      "$oid": "692482cf2847462505c8eb6b"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69248e649b1b1a36213907dc"
+    },
+    "TENSACH": "Tội ác và Trừng phạt",
+    "TACGIA": "Fyodor Dostoevsky",
+    "DONGIA": 230000,
+    "NAMXUATBAN": 2021,
+    "MANXB": {
+      "$oid": "692481932847462505c8eb4f"
+    },
+    "SOLUONG": 20,
+    "COVER": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1666406745i/63057824.jpg",
+    "THELOAI": {
+      "$oid": "692482cf2847462505c8eb6b"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69248ea49b1b1a36213907e3"
+    },
+    "TENSACH": "Bắt trẻ đồng xanh",
+    "TACGIA": "J.D. Salinger",
+    "DONGIA": 320000,
+    "NAMXUATBAN": 2017,
+    "MANXB": {
+      "$oid": "692481b62847462505c8eb55"
+    },
+    "SOLUONG": 0,
+    "COVER": "https://online.pubhtml5.com/xzcmj/ezxe/files/shot.jpg",
+    "THELOAI": {
+      "$oid": "692482cf2847462505c8eb6b"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "6924963bfcd17eb5fc1fd21e"
+    },
+    "TENSACH": "Thơ Hàn Mặc Tử",
+    "TACGIA": "Hàn Mặc Tử",
+    "DONGIA": 130000,
+    "NAMXUATBAN": 2016,
+    "MANXB": {
+      "$oid": "6924947dfcd17eb5fc1fd1f6"
+    },
+    "SOLUONG": 30,
+    "COVER": "https://static.ybox.vn/2021/8/0/1628392089708-tho-han-mac-tu-han-mac-tu.jpg",
+    "THELOAI": {
+      "$oid": "692483ec2847462505c8eb8a"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "692496cdfcd17eb5fc1fd22d"
+    },
+    "TENSACH": "Chúa tể những chiếc nhẫn",
+    "TACGIA": "J.R.R. Tolkien",
+    "DONGIA": 189000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "692481b62847462505c8eb55"
+    },
+    "SOLUONG": 30,
+    "COVER": "https://timheald.com/wp-content/uploads/2023/03/The-Lord-of-the-Rings-768x1024.jpg",
+    "THELOAI": {
+      "$oid": "692482e42847462505c8eb6e"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69249713fcd17eb5fc1fd236"
+    },
+    "TENSACH": "A Game of Thrones",
+    "TACGIA": "George R.R. Martin",
+    "DONGIA": 320000,
+    "NAMXUATBAN": 2023,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 7,
+    "COVER": "https://m.media-amazon.com/images/I/910b1MoDXRL._UF1000,1000_QL80_.jpg",
+    "THELOAI": {
+      "$oid": "692482e42847462505c8eb6e"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "6924975dfcd17eb5fc1fd23f"
+    },
+    "TENSACH": "Phù thủy xứ Oz",
+    "TACGIA": "L. Frank Baum",
+    "DONGIA": 380000,
+    "NAMXUATBAN": 2019,
+    "MANXB": {
+      "$oid": "692481c92847462505c8eb58"
+    },
+    "SOLUONG": 29,
+    "COVER": "https://xemsachhay.com/wp-content/uploads/2018/04/41633_48176.jpg",
+    "THELOAI": {
+      "$oid": "692482e42847462505c8eb6e"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69249797fcd17eb5fc1fd248"
+    },
+    "TENSACH": "The Hobbit",
+    "TACGIA": "J.R.R. Tolkien",
+    "DONGIA": 209000,
+    "NAMXUATBAN": 2016,
+    "MANXB": {
+      "$oid": "6924815f2847462505c8eb46"
+    },
+    "SOLUONG": 22,
+    "COVER": "https://taiebooks.com/wp-content/uploads/2024/09/the-hobbit.jpg",
+    "THELOAI": {
+      "$oid": "692482e42847462505c8eb6e"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "692497d6fcd17eb5fc1fd251"
+    },
+    "TENSACH": "Dune",
+    "TACGIA": "Frank Herbert",
+    "DONGIA": 120000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "692481a62847462505c8eb52"
+    },
+    "SOLUONG": 29,
+    "COVER": "https://sb.tinhte.vn/2021/10/5695070_image.jpg",
+    "THELOAI": {
+      "$oid": "692482fd2847462505c8eb71"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69249807fcd17eb5fc1fd25a"
+    },
+    "TENSACH": "Foundation",
+    "TACGIA": "Isaac Asimov",
+    "DONGIA": 301000,
+    "NAMXUATBAN": 2025,
+    "MANXB": {
+      "$oid": "692481932847462505c8eb4f"
+    },
+    "SOLUONG": 29,
+    "COVER": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1633674942i/59239482.jpg",
+    "THELOAI": {
+      "$oid": "692482fd2847462505c8eb71"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69249848fcd17eb5fc1fd263"
+    },
+    "TENSACH": "Trò chơi của Ender",
+    "TACGIA": "Orson Scott Card",
+    "DONGIA": 320000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "6924816d2847462505c8eb49"
+    },
+    "SOLUONG": 39,
+    "COVER": "https://mpd-biblio-covers.imgix.net/9780765394866.jpg",
+    "THELOAI": {
+      "$oid": "692482fd2847462505c8eb71"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69249886fcd17eb5fc1fd26c"
+    },
+    "TENSACH": "The Martian",
+    "TACGIA": "Andy Weir",
+    "DONGIA": 239000,
+    "NAMXUATBAN": 2018,
+    "MANXB": {
+      "$oid": "692481b62847462505c8eb55"
+    },
+    "SOLUONG": 41,
+    "COVER": "https://www.elleman.vn/app/uploads/2020/05/08/177837/The-Martian_sach-khoa-hoc-vien-tuong_elle-man_0520.jpg",
+    "THELOAI": {
+      "$oid": "692482fd2847462505c8eb71"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "692498c2fcd17eb5fc1fd275"
+    },
+    "TENSACH": "Mười người da đen nhỏ",
+    "TACGIA": "Agatha Christie",
+    "DONGIA": 450000,
+    "NAMXUATBAN": 2023,
+    "MANXB": {
+      "$oid": "692481a62847462505c8eb52"
+    },
+    "SOLUONG": 43,
+    "COVER": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1370880841l/18053469.jpg",
+    "THELOAI": {
+      "$oid": "692483142847462505c8eb74"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "692498fefcd17eb5fc1fd27e"
+    },
+    "TENSACH": "Khu vườn Bí mật",
+    "TACGIA": "Donna Tartt",
+    "DONGIA": 230000,
+    "NAMXUATBAN": 2014,
+    "MANXB": {
+      "$oid": "692481a62847462505c8eb52"
+    },
+    "SOLUONG": 34,
+    "COVER": "https://i0.wp.com/bloganchoi.com/wp-content/uploads/2022/05/khu-vuon-bi-mat-1.jpg",
+    "THELOAI": {
+      "$oid": "692483142847462505c8eb74"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 1
+  },
+  {
+    "_id": {
+      "$oid": "69249942fcd17eb5fc1fd287"
+    },
+    "TENSACH": "Gone Girl",
+    "TACGIA": "Gillian Flynn",
+    "DONGIA": 265000,
+    "NAMXUATBAN": 2015,
+    "MANXB": {
+      "$oid": "6924816d2847462505c8eb49"
+    },
+    "SOLUONG": 50,
+    "COVER": "https://bizweb.dktcdn.net/thumb/grande/100/378/470/products/gone-girl-gillian-flynn-paperback-25-sept-2014-uk.jpg?v=1671689751243",
+    "THELOAI": {
+      "$oid": "692483142847462505c8eb74"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "692499affcd17eb5fc1fd290"
+    },
+    "TENSACH": "In Cold Blood",
+    "TACGIA": "Truman Capote",
+    "DONGIA": 570000,
+    "NAMXUATBAN": 2016,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 22,
+    "COVER": "https://sachngoaivan.vn/wp-content/uploads/2021/08/in-cold-blood-truman-capote.jpg",
+    "THELOAI": {
+      "$oid": "692483142847462505c8eb74"
+    },
+    "__v": 0,
+    "LUOTMUON": 0,
+    "XOA": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294b6766bd37e22974ac3d"
+    },
+    "TENSACH": "Đồi gió hú",
+    "TACGIA": "Emily Bronte",
+    "DONGIA": 234000,
+    "NAMXUATBAN": 2021,
+    "MANXB": {
+      "$oid": "692481932847462505c8eb4f"
+    },
+    "SOLUONG": 6,
+    "COVER": "https://product.hstatic.net/200000343865/product/doi-gio-hu_ce3575ae8f044836b9590ffaa32c1e88_master.jpg",
+    "THELOAI": {
+      "$oid": "6924831d2847462505c8eb77"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294bb966bd37e22974ac4f"
+    },
+    "TENSACH": "Cuốn sổ tay",
+    "TACGIA": "Nicholas Sparks",
+    "DONGIA": 189000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "6924947dfcd17eb5fc1fd1f6"
+    },
+    "SOLUONG": 8,
+    "COVER": "https://estudiorevela.com/wp-content/uploads/2023/10/image-470.jpeg",
+    "THELOAI": {
+      "$oid": "6924831d2847462505c8eb77"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294d1e66bd37e22974ac5e"
+    },
+    "TENSACH": "Bác sĩ Zhivago",
+    "TACGIA": "Boris Pasternak",
+    "DONGIA": 210000,
+    "NAMXUATBAN": 2021,
+    "MANXB": {
+      "$oid": "692481b62847462505c8eb55"
+    },
+    "SOLUONG": 32,
+    "COVER": "https://4.bp.blogspot.com/-ds_hyHlkuYg/VSG5pmQ_DtI/AAAAAAAANUs/1Wf_cvJkTkY/s1600/91Yl0U8DlSL._SL1500_.jpg",
+    "THELOAI": {
+      "$oid": "6924831d2847462505c8eb77"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294d8f66bd37e22974ac6a"
+    },
+    "TENSACH": "Vợ Người Du Hành Thời Gian",
+    "TACGIA": "Audrey Niffenegger",
+    "DONGIA": 245000,
+    "NAMXUATBAN": 2018,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 22,
+    "COVER": "https://ebookvie.com/wp-content/uploads/2023/12/ebook-vo-nguoi-du-hanh-thoi-gian-prc-pdf-epub.jpg",
+    "THELOAI": {
+      "$oid": "6924831d2847462505c8eb77"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294df866bd37e22974ac7b"
+    },
+    "TENSACH": "Sapiens: Lược sử loài người",
+    "TACGIA": "Yuval Noah Harari",
+    "DONGIA": 180000,
+    "NAMXUATBAN": 2022,
+    "MANXB": {
+      "$oid": "6924947dfcd17eb5fc1fd1f6"
+    },
+    "SOLUONG": 2,
+    "COVER": "https://static.getonmic.com/images/0c193a38-4b4d-411d-9cab-324cb3366f77.jpg",
+    "THELOAI": {
+      "$oid": "6924832c2847462505c8eb7a"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294e3266bd37e22974ac84"
+    },
+    "TENSACH": "Kẻ trộm sách",
+    "TACGIA": "Markus Zusak",
+    "DONGIA": 340000,
+    "NAMXUATBAN": 2014,
+    "MANXB": {
+      "$oid": "692481a62847462505c8eb52"
+    },
+    "SOLUONG": 7,
+    "COVER": "https://chiasemoi.com/wp-content/uploads/2019/12/sach-ke-trom-sach.jpg",
+    "THELOAI": {
+      "$oid": "6924832c2847462505c8eb7a"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294e7166bd37e22974ac8d"
+    },
+    "TENSACH": "Người đua diều",
+    "TACGIA": "Khaled Hosseini",
+    "DONGIA": 340000,
+    "NAMXUATBAN": 2017,
+    "MANXB": {
+      "$oid": "6924815f2847462505c8eb46"
+    },
+    "SOLUONG": 8,
+    "COVER": "https://i.pinimg.com/originals/07/25/bd/0725bd7e2e97ab82215516e3a015b092.jpg",
+    "THELOAI": {
+      "$oid": "6924832c2847462505c8eb7a"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294eb466bd37e22974ac96"
+    },
+    "TENSACH": "Tên của đóa hồng",
+    "TACGIA": "Umberto Eco",
+    "DONGIA": 238000,
+    "NAMXUATBAN": 2012,
+    "MANXB": {
+      "$oid": "692481a62847462505c8eb52"
+    },
+    "SOLUONG": 11,
+    "COVER": "https://thuviensach.vn/img/news/2022/11/larger/12232-ten-cua-doa-hong-1.jpg",
+    "THELOAI": {
+      "$oid": "6924832c2847462505c8eb7a"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294ee966bd37e22974ac9f"
+    },
+    "TENSACH": "Wolf Hall",
+    "TACGIA": "Hilary Mantel",
+    "DONGIA": 410000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "692481932847462505c8eb4f"
+    },
+    "SOLUONG": 13,
+    "COVER": "https://m.media-amazon.com/images/I/81mv36RAv3L.jpg",
+    "THELOAI": {
+      "$oid": "6924832c2847462505c8eb7a"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294f7e66bd37e22974acb6"
+    },
+    "TENSACH": "IT",
+    "TACGIA": "Stephen King",
+    "DONGIA": 240000,
+    "NAMXUATBAN": 2018,
+    "MANXB": {
+      "$oid": "692481932847462505c8eb4f"
+    },
+    "SOLUONG": 7,
+    "COVER": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781501175466/it-9781501175466_hr.jpg",
+    "THELOAI": {
+      "$oid": "692483622847462505c8eb80"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294fc466bd37e22974acbf"
+    },
+    "TENSACH": "Dracula",
+    "TACGIA": "Bram Stoker",
+    "DONGIA": 870000,
+    "NAMXUATBAN": 2018,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 9,
+    "COVER": "https://media.s-bol.com/0zGVWyK1NrJy/O7JPRYL/550x825.jpg",
+    "THELOAI": {
+      "$oid": "692483622847462505c8eb80"
+    },
+    "XOA": 0,
+    "__v": 0,
+
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "69294ff766bd37e22974acc8"
+    },
+    "TENSACH": "Frankenstein",
+    "TACGIA": "Mary Shelley",
+    "DONGIA": 310000,
+    "NAMXUATBAN": 2021,
+    "MANXB": {
+      "$oid": "692481b62847462505c8eb55"
+    },
+    "SOLUONG": 20,
+    "COVER": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1666719737i/63099538.jpg",
+    "THELOAI": {
+      "$oid": "692483622847462505c8eb80"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929502866bd37e22974acd1"
+    },
+    "TENSACH": "The Exorcist",
+    "TACGIA": "William Peter Blatty",
+    "DONGIA": 340000,
+    "NAMXUATBAN": 2018,
+    "MANXB": {
+      "$oid": "6924947dfcd17eb5fc1fd1f6"
+    },
+    "SOLUONG": 10,
+    "COVER": "https://static.tvtropes.org/pmwiki/pub/images/theexorcist1973.jpg",
+    "THELOAI": {
+      "$oid": "692483622847462505c8eb80"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929507566bd37e22974acda"
+    },
+    "TENSACH": "Bóng ma đồi Haunting",
+    "TACGIA": "Shirley Jackson",
+    "DONGIA": 179000,
+    "NAMXUATBAN": 2017,
+    "MANXB": {
+      "$oid": "6924947dfcd17eb5fc1fd1f6"
+    },
+    "SOLUONG": 20,
+    "COVER": "https://m.media-amazon.com/images/I/81t8SgIF56L.jpg",
+    "THELOAI": {
+      "$oid": "692483622847462505c8eb80"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929510766bd37e22974ace7"
+    },
+    "TENSACH": "Hoàng tử bé",
+    "TACGIA": "Antoine de Sain",
+    "DONGIA": 240000,
+    "NAMXUATBAN": 2019,
+    "MANXB": {
+      "$oid": "692481932847462505c8eb4f"
+    },
+    "SOLUONG": 23,
+    "COVER": "https://tiemsach.org/wp-content/uploads/2023/09/1-1.jpg",
+    "THELOAI": {
+      "$oid": "6924836e2847462505c8eb83"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929513066bd37e22974acf0"
+    },
+    "TENSACH": "Charlotte's Web",
+    "TACGIA": "E.B. White",
+    "DONGIA": 210000,
+    "NAMXUATBAN": 2019,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 18,
+    "COVER": "https://image.tmdb.org/t/p/original/fU0IR5HF8KxQbZijuWKPTrY81Qv.jpg",
+    "THELOAI": {
+      "$oid": "6924836e2847462505c8eb83"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929515766bd37e22974acf9"
+    },
+    "TENSACH": "Matilda",
+    "TACGIA": "Roald Dahl",
+    "DONGIA": 200000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "6924815f2847462505c8eb46"
+    },
+    "SOLUONG": 19,
+    "COVER": "https://static1.srcdn.com/wordpress/wp-content/uploads/2023/05/matilda.jpg",
+    "THELOAI": {
+      "$oid": "6924836e2847462505c8eb83"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929518266bd37e22974ad02"
+    },
+    "TENSACH": "Alice ở xứ sở thần tiên",
+    "TACGIA": "Lewis Carroll",
+    "DONGIA": 280000,
+    "NAMXUATBAN": 2018,
+    "MANXB": {
+      "$oid": "692481b62847462505c8eb55"
+    },
+    "SOLUONG": 8,
+    "COVER": "https://static1.dienanh.net/upload/202208/bba8d770-b8a2-4a40-877f-ee0adc372fe9.jpg",
+    "THELOAI": {
+      "$oid": "6924836e2847462505c8eb83"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929541f66bd37e22974ad2c"
+    },
+    "TENSACH": "Từ Ấy",
+    "TACGIA": "Tố Hữu",
+    "DONGIA": 210000,
+    "NAMXUATBAN": 2020,
+    "MANXB": {
+      "$oid": "6924815f2847462505c8eb46"
+    },
+    "SOLUONG": 90,
+    "COVER": "https://4.bp.blogspot.com/-AZ1Jcz3kYkw/VLyCAheT2UI/AAAAAAAAHbk/IwYlhi5uSJQ/s1600/phan-tich-bai-tho-tu-ay-to-huu-1.jpg",
+    "THELOAI": {
+      "$oid": "692483ec2847462505c8eb8a"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "6929544c66bd37e22974ad35"
+    },
+    "TENSACH": "Nhật ký trong tù",
+    "TACGIA": "Hồ Chí Minh",
+    "DONGIA": 900000,
+    "NAMXUATBAN": 2019,
+    "MANXB": {
+      "$oid": "692481782847462505c8eb4c"
+    },
+    "SOLUONG": 14,
+    "COVER": "https://baocantho.com.vn/image/fckeditor/upload/2023/20230518/images/nhat-ky-trong-tu.jpg",
+    "THELOAI": {
+      "$oid": "692483ec2847462505c8eb8a"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  },
+  {
+    "_id": {
+      "$oid": "692954de66bd37e22974ad42"
+    },
+    "TENSACH": "Quê hương",
+    "TACGIA": "Giang Nam",
+    "DONGIA": 210000,
+    "NAMXUATBAN": 2016,
+    "MANXB": {
+      "$oid": "692481a62847462505c8eb52"
+    },
+    "SOLUONG": 21,
+    "COVER": "https://media.baoquangninh.vn/dataimages/201607/original/images875001_Tr6_7.jpg",
+    "THELOAI": {
+      "$oid": "692483ec2847462505c8eb8a"
+    },
+    "XOA": 0,
+    "__v": 0,
+    "LUOTMUON": 0
+  }
+]

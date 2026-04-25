@@ -1,0 +1,184 @@
+[
+  {
+    "_id": "SACH01",
+    "TENSACH": "Đắc Nhân Tâm",
+    "DONGIA": "100,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB03",
+    "TACGIA": "Dale Carnegie",
+    "COVER": "https://www.netabooks.vn/Data/Sites/1/Product/64105/dac-nhan-tam-thuat-thu-phuc-long-nguoi-3.jpg"
+  },
+  {
+    "_id": "SACH02",
+    "TENSACH": "Nhật Ký Trong Tù",
+    "DONGIA": "300,000₫",
+    "NAMXUATBAN": 2024,
+    "MANXB": "NXB03",
+    "TACGIA": "Hồ Chí Minh",
+    "COVER": "https://onthitot.com/wp-content/uploads/2018/02/thien-nhien-trong-tap-nhat-ki-trong-tu-cua-ho-chi-minh.2-323x420.jpg"
+  },
+  {
+    "_id": "SACH03",
+    "TENSACH": "Thơ văn Hàn Mặc Tử",
+    "DONGIA": "200,000₫",
+    "NAMXUATBAN": 2021,
+    "MANXB": "NXB03",
+    "TACGIA": "Hàn Mặc Tử",
+    "COVER": "https://www.netabooks.vn/Data/Sites/1/Product/5619/1.jpg"
+  },
+  {
+    "_id": "SACH04",
+    "TENSACH": "Hồ Xuân Hương- Thơ và Đời",
+    "DONGIA": "220,000₫",
+    "NAMXUATBAN": 2019,
+    "MANXB": "NXB03",
+    "TACGIA": "Hồ Xuân Hương",
+    "COVER": "https://revelogue.com/wp-content/uploads/2020/08/ho-xuan-huong-tho-va-doi-e1596711656114.jpg"
+  },
+  {
+    "_id": "SACH05",
+    "TENSACH": "Sherlock Holmes",
+    "DONGIA": "280,000₫",
+    "NAMXUATBAN": 2024,
+    "MANXB": "NXB03",
+    "TACGIA": "Conan Doyle",
+    "COVER": "https://cdn0.fahasa.com/media/catalog/product/8/9/8935095622832_3.jpg"
+  },
+  {
+    "_id": "SACH06",
+    "TENSACH": "Tây Du Kí",
+    "DONGIA": "190,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB03",
+    "TACGIA": "Ngô Thừa Ân",
+    "COVER": "https://cdn0.fahasa.com/media/catalog/product/i/m/image_221560.jpg"
+  },
+  {
+    "_id": "SACH07",
+    "TENSACH": "Dế Mèn Phiêu Lưu Ký",
+    "DONGIA": "210,000₫",
+    "NAMXUATBAN": 2024,
+    "MANXB": "NXB01",
+    "TACGIA": "Tô Hoài",
+    "COVER": "https://www.netabooks.vn/Data/Sites/1/Product/27713/de-men-phieu-luu-ky.jpg"
+  },
+  {
+    "_id": "SACH08",
+    "TENSACH": "Góc Sân Và Khoảng Trời",
+    "DONGIA": "200,000₫",
+    "NAMXUATBAN": 2021,
+    "MANXB": "NXB02",
+    "TACGIA": "Trần Đăng Khoa",
+    "COVER": "https://static3.tusach.vn/images/goc-san-va-khoang-troi-hat-gao-lang-ta-tai-ban-2025-1.jpg"
+  },
+  {
+    "_id": "SACH09",
+    "TENSACH": "Tắt Đèn",
+    "DONGIA": "280,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB02",
+    "TACGIA": "Ngô Tất Tố",
+    "COVER": "https://cdn0.fahasa.com/media/catalog/product/9/7/9786043947441.jpg"
+  },
+  {
+    "_id": "SACH10",
+    "TENSACH": "Chiếc Lá Cuối Cùng",
+    "DONGIA": "230,000₫",
+    "NAMXUATBAN": 2021,
+    "MANXB": "NXB03",
+    "TACGIA": "O'Henry",
+    "COVER": "https://salt.tikicdn.com/cache/w1200/ts/product/f9/30/88/52beeff34989c8292d9f69548709777e.jpg"
+  },
+  {
+    "_id": "SACH11",
+    "TENSACH": "Chí Phèo",
+    "DONGIA": "110,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB01",
+    "TACGIA": "Nam Cao",
+    "COVER": "https://www.netabooks.vn/Data/Sites/1/Product/18268/1.jpg"
+  },
+  {
+    "_id": "SACH12",
+    "TENSACH": "Bố Già",
+    "DONGIA": "230,000₫",
+    "NAMXUATBAN": 2025,
+    "MANXB": "NXB03",
+    "TACGIA": "Mario Puzo",
+    "COVER": "https://product.hstatic.net/200000671157/product/vn-11134207-7r98o-loie62eu0rzr88_a1c7236fcbb24dd5acaedf1547a1c6a8_master.jpg"
+  },
+  {
+    "_id": "SACH13",
+    "TENSACH": "Hành Trình Về Phương Đông",
+    "DONGIA": "180,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB03",
+    "TACGIA": "Baird T.Spalding",
+    "COVER": "https://salt.tikicdn.com/cache/w1200/ts/product/60/aa/d1/698a837a28488c0405a5303e87c0e6b8.jpg"
+  },
+  {
+    "_id": "SACH14",
+    "TENSACH": "Những Người Khốn Khổ",
+    "DONGIA": "190,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB03",
+    "TACGIA": "Victor Hugo",
+    "COVER": "https://www.netabooks.vn/Data/Sites/1/Product/17659/nhung-nguoi-khon-kho-tron-bo-5-tap-3.jpg"
+  },
+  {
+    "_id": "SACH15",
+    "TENSACH": "Chiến Tranh và Hòa Bình",
+    "DONGIA": "210,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB03",
+    "TACGIA": "Lev Tolstoy",
+    "COVER": "https://cdn0.fahasa.com/media/catalog/product/8/9/8935230008897.jpg"
+  },
+  {
+    "_id": "SACH16",
+    "TENSACH": "Đồi Gió Hú",
+    "DONGIA": "290,000₫",
+    "NAMXUATBAN": 2012,
+    "MANXB": "NXB03",
+    "TACGIA": "Emily Bronte",
+    "COVER": "https://toplist.vn/images/800px/doi-gio-hu-emily-bronte-810802.jpg"
+  },
+  {
+    "_id": "SACH17",
+    "TENSACH": "Hamlet",
+    "DONGIA": "240,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": "NXB04",
+    "TACGIA": "Shakespare's",
+    "COVER": "https://product.hstatic.net/200000122283/product/hamlet-4ik6m_ae9ccbb858554944b95330b47e981f28_grande.jpg"
+  },
+  {
+    "_id": "SACH18",
+    "TENSACH": "Thủy Hử",
+    "DONGIA": "240,000₫",
+    "NAMXUATBAN": 2022,
+    "MANXB": {
+      "$oid": "69201b5f35a79f203c1d2a92"
+    },
+    "TACGIA": "Thi Nại Am",
+    "COVER": "https://cdn0.fahasa.com/media/catalog/product/8/9/8935230009665_thanh_ly.jpg"
+  },
+  {
+    "_id": "SACH19",
+    "TENSACH": "Đát Rừng Phương Nam",
+    "DONGIA": "220,000₫",
+    "NAMXUATBAN": 2012,
+    "MANXB": "NXB03",
+    "TACGIA": "Đoàn Giỏi",
+    "COVER": "https://dinhtibooks.com.vn/images/products/large/dat_rung_phuong_nam.webp"
+  },
+  {
+    "_id": "SACH20",
+    "TENSACH": "Sans Family",
+    "DONGIA": "220,000₫",
+    "NAMXUATBAN": 2012,
+    "MANXB": "NXB03",
+    "TACGIA": "Hector Malot",
+    "COVER": "https://bizweb.dktcdn.net/thumb/1024x1024/100/370/339/products/khong-gia-dinh.jpg?v=1618888991553"
+  }
+]
